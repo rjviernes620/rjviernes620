@@ -7,7 +7,7 @@
   <!-- Progress Bar -->
   <g>
     <rect x="25" y="60" width="445" height="10" fill="#111219" rx="5" ry="5" />
-    <rect x="25" y="60" width="264.81185872770385" height="10" fill="#3178c6" rx="5" ry="5"  /><rect x="289.81185872770385" y="60" width="90.4110245620407" height="10" fill="#3572A5"   /><rect x="289.81185872770385" y="60" width="3" height="10" fill="#3572A5" /><rect x="380.2228832897446" y="60" width="33.453818967395" height="10" fill="#f1e05a"   /><rect x="380.2228832897446" y="60" width="3" height="10" fill="#f1e05a" /><rect x="413.6767022571396" y="60" width="27.218735781549025" height="10" fill="#e34c26"   /><rect x="413.6767022571396" y="60" width="3" height="10" fill="#e34c26" /><rect x="440.8954380386886" y="60" width="20.869500607067387" height="10" fill="#663399"   /><rect x="440.8954380386886" y="60" width="3" height="10" fill="#663399" /><rect x="461.764938645756" y="60" width="8.235061354244039" height="10" fill="#3D6117"  rx="5" ry="5" /><rect x="461.764938645756" y="60" width="3" height="10" fill="#3D6117" />
+    <rect x="25" y="60" width="264.3954370698112" height="10" fill="#3178c6" rx="5" ry="5"  /><rect x="289.3954370698112" y="60" width="90.46466345485526" height="10" fill="#3572A5"   /><rect x="289.3954370698112" y="60" width="3" height="10" fill="#3572A5" /><rect x="379.86010052466645" y="60" width="33.47366638996898" height="10" fill="#f1e05a"   /><rect x="379.86010052466645" y="60" width="3" height="10" fill="#f1e05a" /><rect x="413.3337669146354" y="60" width="27.234884064993505" height="10" fill="#e34c26"   /><rect x="413.3337669146354" y="60" width="3" height="10" fill="#e34c26" /><rect x="440.5686509796289" y="60" width="20.881882027492363" height="10" fill="#663399"   /><rect x="440.5686509796289" y="60" width="3" height="10" fill="#663399" /><rect x="461.45053300712124" y="60" width="8.549466992878676" height="10" fill="#3D6117"  rx="5" ry="5" /><rect x="461.45053300712124" y="60" width="3" height="10" fill="#3D6117" />
   </g>
 
   <!-- Legends -->
@@ -16,7 +16,7 @@
     <g transform="translate(25, 95)">
       <circle cx="6" cy="6" r="6" fill="#3178c6" />
       <text x="20" y="10" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13" font-weight="600" fill="#f3f4f6">TypeScript</text>
-      <text x="140" y="10" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13" font-weight="500" fill="#ffffff" fill-opacity="0.6">59.5%</text>
+      <text x="140" y="10" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13" font-weight="500" fill="#ffffff" fill-opacity="0.6">59.4%</text>
     </g>
     <g transform="translate(255, 95)">
       <circle cx="6" cy="6" r="6" fill="#3572A5" />
