@@ -7,7 +7,7 @@
   <!-- Progress Bar -->
   <g>
     <rect x="25" y="60" width="445" height="10" fill="#111219" rx="5" ry="5" />
-    <rect x="25" y="60" width="283.5964018678354" height="10" fill="#3178c6" rx="5" ry="5"  /><rect x="308.5964018678354" y="60" width="80.63661644233287" height="10" fill="#3572A5"   /><rect x="308.5964018678354" y="60" width="3" height="10" fill="#3572A5" /><rect x="389.2330183101683" y="60" width="29.837099863346385" height="10" fill="#f1e05a"   /><rect x="389.2330183101683" y="60" width="3" height="10" fill="#f1e05a" /><rect x="419.0701181735147" y="60" width="24.36274410017489" height="10" fill="#e34c26"   /><rect x="419.0701181735147" y="60" width="3" height="10" fill="#e34c26" /><rect x="443.4328622736896" y="60" width="18.946481611946215" height="10" fill="#663399"   /><rect x="443.4328622736896" y="60" width="3" height="10" fill="#663399" /><rect x="462.3793438856358" y="60" width="7.6206561143642055" height="10" fill="#3D6117"  rx="5" ry="5" /><rect x="462.3793438856358" y="60" width="3" height="10" fill="#3D6117" />
+    <rect x="25" y="60" width="284.9716780130119" height="10" fill="#3178c6" rx="5" ry="5"  /><rect x="309.9716780130119" y="60" width="79.94953377314681" height="10" fill="#3572A5"   /><rect x="309.9716780130119" y="60" width="3" height="10" fill="#3572A5" /><rect x="389.9212117861587" y="60" width="29.58286605345506" height="10" fill="#f1e05a"   /><rect x="389.9212117861587" y="60" width="3" height="10" fill="#f1e05a" /><rect x="419.5040778396138" y="60" width="24.15515578628505" height="10" fill="#e34c26"   /><rect x="419.5040778396138" y="60" width="3" height="10" fill="#e34c26" /><rect x="443.6592336258988" y="60" width="18.785043797068028" height="10" fill="#663399"   /><rect x="443.6592336258988" y="60" width="3" height="10" fill="#663399" /><rect x="462.4442774229668" y="60" width="7.555722577033173" height="10" fill="#3D6117"  rx="5" ry="5" /><rect x="462.4442774229668" y="60" width="3" height="10" fill="#3D6117" />
   </g>
 
   <!-- Legends -->
@@ -16,27 +16,27 @@
     <g transform="translate(25, 95)">
       <circle cx="6" cy="6" r="6" fill="#3178c6" />
       <text x="20" y="10" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13" font-weight="600" fill="#f3f4f6">TypeScript</text>
-      <text x="140" y="10" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13" font-weight="500" fill="#ffffff" fill-opacity="0.6">63.7%</text>
+      <text x="140" y="10" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13" font-weight="500" fill="#ffffff" fill-opacity="0.6">64.0%</text>
     </g>
     <g transform="translate(255, 95)">
       <circle cx="6" cy="6" r="6" fill="#3572A5" />
       <text x="20" y="10" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13" font-weight="600" fill="#f3f4f6">Python</text>
-      <text x="140" y="10" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13" font-weight="500" fill="#ffffff" fill-opacity="0.6">18.1%</text>
+      <text x="140" y="10" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13" font-weight="500" fill="#ffffff" fill-opacity="0.6">18.0%</text>
     </g>
     <g transform="translate(25, 123)">
       <circle cx="6" cy="6" r="6" fill="#f1e05a" />
       <text x="20" y="10" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13" font-weight="600" fill="#f3f4f6">JavaScript</text>
-      <text x="140" y="10" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13" font-weight="500" fill="#ffffff" fill-opacity="0.6">6.7%</text>
+      <text x="140" y="10" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13" font-weight="500" fill="#ffffff" fill-opacity="0.6">6.6%</text>
     </g>
     <g transform="translate(255, 123)">
       <circle cx="6" cy="6" r="6" fill="#e34c26" />
       <text x="20" y="10" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13" font-weight="600" fill="#f3f4f6">HTML</text>
-      <text x="140" y="10" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13" font-weight="500" fill="#ffffff" fill-opacity="0.6">5.5%</text>
+      <text x="140" y="10" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13" font-weight="500" fill="#ffffff" fill-opacity="0.6">5.4%</text>
     </g>
     <g transform="translate(25, 151)">
       <circle cx="6" cy="6" r="6" fill="#663399" />
       <text x="20" y="10" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13" font-weight="600" fill="#f3f4f6">CSS</text>
-      <text x="140" y="10" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13" font-weight="500" fill="#ffffff" fill-opacity="0.6">4.3%</text>
+      <text x="140" y="10" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13" font-weight="500" fill="#ffffff" fill-opacity="0.6">4.2%</text>
     </g>
     <g transform="translate(255, 151)">
       <circle cx="6" cy="6" r="6" fill="#3D6117" />
